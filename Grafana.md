@@ -1,4 +1,3 @@
-# Grafana
 Visualizing your stats in Grafana
 
 ## Adding Prometheus Data Source
