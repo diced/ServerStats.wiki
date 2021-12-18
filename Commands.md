@@ -1,4 +1,3 @@
-# Commands
 ServerStats has commands that can [get](Commands#get) stats, [push](Commands#push) stats, and [toggle](Commands#push) pushing stats.
 
 ## `get`
