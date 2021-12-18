@@ -1,5 +1,3 @@
-# Getting Started
-
 Download the latest Jar [here](https://serverstats.diced.me/download)
 
 ## Bukkit/Spigot/Paper & BungeeCord/Waterfall/Velocity etc
