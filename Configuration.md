@@ -1,5 +1,3 @@
-# Configuration
-
 ## Options
 
 ### Root
